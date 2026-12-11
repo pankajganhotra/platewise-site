@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Header, Footer, APP_URL } from "@/components/Chrome";
+import { AppLink } from "@/components/Tracking";
 
 function Ring({ size = 148 }: { size?: number }) {
   const r = 52, c = 2 * Math.PI * r, pct = 950 / 1896;
@@ -30,10 +31,10 @@ export default function Home() {
               stir-fries.
             </p>
             <div className="cta-row">
-              <a className="btn" href={APP_URL}>Open web app</a>
-              <a className="btn btn-ghost" href={APP_URL}>Join the beta</a>
+              <AppLink className="btn" href={APP_URL}>Open web app</AppLink>
+              <AppLink className="btn btn-ghost" href={APP_URL}>Join the beta</AppLink>
             </div>
-            <p className="muted small">Free to start. No ads, no analytics.</p>
+            <p className="muted small">Free to start. No ads. No tracking cookies.</p>
           </div>
           <div className="hero-art">
             <div className="phone float">
@@ -93,7 +94,7 @@ export default function Home() {
             </article>
             <article className="card c-priv">
               <h3>Private by design</h3>
-              <p>No ads. No analytics. Delete your account and everything with it from Settings at any time.</p>
+              <p>No ads. No tracking cookies. Delete your account and everything with it from Settings at any time.</p>
             </article>
           </div>
         </section>
@@ -104,7 +105,7 @@ export default function Home() {
               <h2>Free to start.</h2>
               <p>PlateWise is in beta. Open it in your browser, sign in with Google and log your first plate in under a minute.</p>
             </div>
-            <a className="btn btn-light" href={APP_URL}>Open web app</a>
+            <AppLink className="btn btn-light" href={APP_URL}>Open web app</AppLink>
           </div>
         </section>
 
