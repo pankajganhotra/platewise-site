@@ -4,7 +4,7 @@ export const metadata: Metadata = { title: "Privacy policy | PlateWise" };
 
 export default function Privacy() {
   return (
-    <Doc title="Privacy policy" updated="8 December 2026">
+    <Doc title="Privacy policy" updated="11 December 2026">
       <p>PlateWise is a calorie and diet tracker made by The Vibe Coder. This policy explains what we collect, why, and the choices you have. Questions: <a href="mailto:support@thevibecoder.co.in">support@thevibecoder.co.in</a>.</p>
       <h2>What we collect</h2>
       <ul>
@@ -18,10 +18,13 @@ export default function Privacy() {
       <h2>What we do not do</h2>
       <ul>
         <li>No advertising and no ad identifiers.</li>
-        <li>No analytics and no crash-reporting services.</li>
+        <li>No tracking cookies, no cross-site tracking and no crash-reporting services.</li>
+        <li>Anonymous page views only: see &quot;Website and app visits&quot; below.</li>
         <li>No sale of your data and no purchases in the app.</li>
         <li>The app is not directed at children and is intended for people aged 18 and over.</li>
       </ul>
+      <h2>Website and app visits</h2>
+      <p>We count anonymous page views, using cookieless Vercel Web Analytics and a simple counter that stores the page, the referring website and any campaign tag (such as utm_source) in our own database, so we can see which links bring visitors. There are no cookies, no cross-site tracking and no personal identifier, and no data is sold.</p>
       <h2>Service providers</h2>
       <p>We use Google Firebase (Authentication, Firestore database, App Check and AI Logic) and Google Sign-In to run the service. Your account, measurements and food log are stored in Firestore and are accessible only to your account.</p>
       <h2>Deleting your data</h2>
